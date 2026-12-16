@@ -50,7 +50,7 @@ public sealed class AnalyticsClient
             () => _kiota.Customer_service_metric[customerServiceMetricType][evaluationType].GetAsync(cfg =>
         {
             cfg.QueryParameters.EvaluationMarketplaceId = evaluationMarketplaceId;
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -68,7 +68,7 @@ public sealed class AnalyticsClient
             accessToken,
             () => _kiota.Seller_standards_profile.GetAsync(cfg =>
         {
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -88,7 +88,7 @@ public sealed class AnalyticsClient
             accessToken,
             () => _kiota.Seller_standards_profile[program][cycle].GetAsync(cfg =>
         {
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -116,6 +116,6 @@ public sealed class AnalyticsClient
             {
                 cfg.QueryParameters.Sort = sort;
             }
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 }
