@@ -7,7 +7,13 @@ Read seller standards profiles, customer service metrics and listing traffic rep
 
 ## Installation
 
-The package `EBay.AnalyticsAndReporting` is not on nuget.org yet. Reference the project, or build the package and add it to a local feed:
+Install from [NuGet](https://www.nuget.org/packages/EBay.AnalyticsAndReporting):
+
+```bash
+dotnet add package EBay.AnalyticsAndReporting
+```
+
+Or build from source:
 
 ```bash
 dotnet pack EBay.AnalyticsAndReporting -c Release -o artifacts/packages
